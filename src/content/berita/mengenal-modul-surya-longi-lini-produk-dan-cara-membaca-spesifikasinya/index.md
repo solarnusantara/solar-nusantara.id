@@ -5,9 +5,9 @@ description: "Mengenal modul surya LONGi di SonusHUB: lini produk Hi-MO 650 Wp d
 heroImage: "./hero.webp"
 heroImageAlt: "Ilustrasi modul surya dengan buku panduan tertutup di sampingnya"
 focusKeyphrase: "modul surya longi"
-pubDate: "2026-11-22"
+pubDate: "2026-12-01"
 tags: ["pengetahuan-material", "modul-surya", "merek", "teknis"]
-draft: true
+draft: false
 ---
 
 Modul surya adalah kategori material yang menentukan profil keluaran sebuah PLTS, dan di katalog SonusHUB kategori tersebut diisi antara lain oleh modul surya LONGi. Bagi pembeli material PLTS, mengenal sebuah merek berarti tahu varian apa yang benar-benar tersedia dan parameter apa yang wajib dibaca sebelum inquiry dikirim. Artikel ini tidak mengulang dasar-dasar pemilihan panel, melainkan langsung membahas lini produk LONGi di SonusHUB dan cara membedah spesifikasinya.
