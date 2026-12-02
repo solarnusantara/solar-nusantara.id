@@ -1197,7 +1197,7 @@
     {
       "id": "developer--walkway-tray--pengadaan",
       "kind": "longtail",
-      "status": "generated",
+      "status": "published",
       "rank": 35,
       "buyer": "developer",
       "buyerLabel": "Developer Energi Terbarukan",
@@ -1215,7 +1215,8 @@
       ],
       "sonushubLink": "https://sonushub.id/category/cable-trays-trunking-fittings-cr",
       "priority": 60,
-      "generatedAt": "2026-11-22T18:16:18.523Z"
+      "generatedAt": "2026-11-22T18:16:18.523Z",
+      "publishedAt": "2026-12-02T01:23:06.012Z"
     },
     {
       "id": "developer--walkway-tray--mutu",

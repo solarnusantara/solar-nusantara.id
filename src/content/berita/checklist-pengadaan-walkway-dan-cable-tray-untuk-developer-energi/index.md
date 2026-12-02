@@ -5,9 +5,9 @@ description: "Checklist pengadaan walkway cable tray developer energi terbarukan
 heroImage: "./hero.webp"
 heroImageAlt: "Ilustrasi cable tray logam dan walkway atap dalam peti kayu di atas palet dengan papan jepit berisi daftar centang"
 focusKeyphrase: "pengadaan walkway cable tray developer energi terbarukan"
-pubDate: "2026-11-22"
+pubDate: "2026-12-02"
 tags: ["developer", "walkway-cable-tray", "pengadaan-material", "teknis"]
-draft: true
+draft: false
 ---
 
 Kesalahan pengadaan yang paling mahal di proyek PLTS jarang berasal dari modul atau inverter. Sering justru dari walkway dan cable tray yang dipesan terlalu cepat, sebelum tata letak string dan rute kabel dibekukan. Jalur walkway kemudian bertabrakan dengan zona pemeliharaan, sementara tray AC tidak memenuhi radius bending kabel DC. Dalam pengadaan walkway cable tray developer energi terbarukan, urutan verifikasi seperti inilah yang menentukan apakah material tiba sesuai kebutuhan atau berakhir sebagai stok mati di gudang.
