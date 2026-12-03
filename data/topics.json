@@ -2199,7 +2199,7 @@
     {
       "id": "manufaktur--inverter--pengadaan",
       "kind": "longtail",
-      "status": "generated",
+      "status": "published",
       "rank": 36,
       "buyer": "manufaktur",
       "buyerLabel": "Industri Manufaktur",
@@ -2217,7 +2217,8 @@
       ],
       "sonushubLink": "https://sonushub.id/category/inx-string-hybrid-inverters-sh",
       "priority": 45,
-      "generatedAt": "2026-11-22T18:17:09.626Z"
+      "generatedAt": "2026-11-22T18:17:09.626Z",
+      "publishedAt": "2026-12-03T01:23:07.942Z"
     },
     {
       "id": "manufaktur--inverter--mutu",

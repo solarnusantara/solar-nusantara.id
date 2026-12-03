@@ -5,9 +5,9 @@ description: "Checklist pengadaan dan garansi inverter PLTS industri manufaktur:
 heroImage: "./hero.webp"
 heroImageAlt: "Ilustrasi inverter surya dalam peti kayu di atas palet dengan papan jepit berisi daftar centang"
 focusKeyphrase: "garansi inverter plts industri manufaktur"
-pubDate: "2026-11-22"
+pubDate: "2026-12-03"
 tags: ["manufaktur", "inverter", "pengadaan-material", "teknis"]
-draft: true
+draft: false
 ---
 
 Kesalahan pengadaan inverter yang paling mahal sering tidak terlihat di lembar penawaran. Tim pengadaan membandingkan kapasitas kWp dan efisiensi, lalu menerbitkan PO tanpa memeriksa cakupan garansi inverter PLTS industri manufaktur. Beberapa kuartal kemudian, ketika satu unit berhenti dan beban lini produksi harus dialihkan, barulah terlihat bahwa penggantian unit, pengiriman suku cadang, dan waktu tunggu tidak diatur dalam kontrak. Pada industri manufaktur yang beban siang harinya relatif padat dan stabil, jeda akibat inverter mati jauh lebih mengganggu daripada selisih spesifikasi yang diperdebatkan saat tender.
