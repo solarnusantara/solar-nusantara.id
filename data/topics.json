@@ -6683,7 +6683,7 @@
     {
       "id": "umum--merek--sutrado",
       "kind": "longtail",
-      "status": "generated",
+      "status": "published",
       "rank": 38,
       "buyer": "umum",
       "buyerLabel": "Pembeli Material PLTS (pengadaan, project manager, kontraktor)",
@@ -6702,7 +6702,8 @@
       ],
       "sonushubLink": "https://sonushub.id/category/crx-ac-power-cable-sh",
       "priority": 95,
-      "generatedAt": "2026-11-22T18:20:01.449Z"
+      "generatedAt": "2026-11-22T18:20:01.449Z",
+      "publishedAt": "2026-12-04T01:23:05.445Z"
     },
     {
       "id": "pabrik-manufaktur--desain-sizing--pilar",

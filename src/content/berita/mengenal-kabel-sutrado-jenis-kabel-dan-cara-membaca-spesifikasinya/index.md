@@ -5,9 +5,9 @@ description: "Panduan mengenal kabel Sutrado: jenis NYY, NYA, NYAF, cara membaca
 heroImage: "./hero.webp"
 heroImageAlt: "Ilustrasi gulungan kabel daya AC berinti banyak dengan sepatu kabel dengan buku panduan tertutup di sampingnya"
 focusKeyphrase: "kabel sutrado"
-pubDate: "2026-11-22"
+pubDate: "2026-12-04"
 tags: ["pengetahuan-material", "kabel-ac", "merek", "teknis"]
-draft: true
+draft: false
 ---
 
 Sutrado adalah merek pada kategori kabel daya dan kabel instalasi yang dipakai untuk distribusi AC, grounding, serta sambungan kontrol pada sistem PLTS. Bagi pembeli material PLTS, merek ini masuk dalam daftar kandidat saat spesifikasi proyek membutuhkan kabel dengan ukuran penampang dan jumlah inti yang jelas. Karena itu, artikel turunan ini langsung membahas lini produk dan cara membaca spesifikasinya, bukan mengulang dasar pemilihan kabel. Fokusnya adalah membantu pengadaan, project manager, dan kontraktor EPC menyusun daftar periksa sebelum mengirim inquiry.
