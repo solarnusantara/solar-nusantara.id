@@ -330,7 +330,7 @@
     {
       "id": "epc--walkway-tray--mutu",
       "kind": "longtail",
-      "status": "pending",
+      "status": "generated",
       "rank": 48,
       "buyer": "epc",
       "buyerLabel": "Kontraktor EPC PLTS",
@@ -347,12 +347,13 @@
         "teknis"
       ],
       "sonushubLink": "https://sonushub.id/category/cable-trays-trunking-fittings-cr",
-      "priority": 60
+      "priority": 60,
+      "generatedAt": "2026-12-06T18:12:29.246Z"
     },
     {
       "id": "epc--inverter--panduan",
       "kind": "pillar",
-      "status": "pending",
+      "status": "failed",
       "rank": 44,
       "buyer": "epc",
       "buyerLabel": "Kontraktor EPC PLTS",
@@ -368,7 +369,8 @@
         "panduan"
       ],
       "sonushubLink": "https://sonushub.id/category/inx-string-hybrid-inverters-sh",
-      "priority": 50
+      "priority": 50,
+      "lastError": "failed 3 attempts"
     },
     {
       "id": "epc--inverter--spesifikasi",
@@ -1083,7 +1085,7 @@
     {
       "id": "developer--pv-modul--pengadaan",
       "kind": "longtail",
-      "status": "pending",
+      "status": "generated",
       "rank": 46,
       "buyer": "developer",
       "buyerLabel": "Developer Energi Terbarukan",
@@ -1100,7 +1102,8 @@
         "teknis"
       ],
       "sonushubLink": "https://sonushub.id/category/pvx-solar-modules-sh",
-      "priority": 90
+      "priority": 90,
+      "generatedAt": "2026-12-06T18:11:32.936Z"
     },
     {
       "id": "developer--pv-modul--mutu",
@@ -1795,7 +1798,7 @@
     {
       "id": "manufaktur--mounting-rel--panduan",
       "kind": "pillar",
-      "status": "pending",
+      "status": "failed",
       "rank": 42,
       "buyer": "manufaktur",
       "buyerLabel": "Industri Manufaktur",
@@ -1811,7 +1814,8 @@
         "panduan"
       ],
       "sonushubLink": "https://sonushub.id/category/mnt-pv-rail-mounting-hardware-sh",
-      "priority": 90
+      "priority": 90,
+      "lastError": "failed 3 attempts"
     },
     {
       "id": "manufaktur--mounting-rel--spesifikasi",
@@ -1882,7 +1886,7 @@
     {
       "id": "manufaktur--mounting-rel--mutu",
       "kind": "longtail",
-      "status": "pending",
+      "status": "failed",
       "rank": 47,
       "buyer": "manufaktur",
       "buyerLabel": "Industri Manufaktur",
@@ -1899,7 +1903,8 @@
         "teknis"
       ],
       "sonushubLink": "https://sonushub.id/category/mnt-pv-rail-mounting-hardware-sh",
-      "priority": 90
+      "priority": 90,
+      "lastError": "failed 3 attempts"
     },
     {
       "id": "manufaktur--pv-modul--panduan",
@@ -6299,7 +6304,7 @@
     {
       "id": "umum--pengetahuan--baterai-lithium-plts-hybrid",
       "kind": "longtail",
-      "status": "pending",
+      "status": "generated",
       "rank": 45,
       "buyer": "umum",
       "buyerLabel": "Pembeli Material PLTS (pengadaan, project manager, kontraktor)",
@@ -6314,7 +6319,8 @@
         "teknis"
       ],
       "sonushubLink": "https://sonushub.id/category/inx-string-hybrid-inverters-sh",
-      "priority": 95
+      "priority": 95,
+      "generatedAt": "2026-12-06T18:11:33.863Z"
     },
     {
       "id": "umum--pengetahuan--jenis-mounting-plts",
@@ -6419,7 +6425,7 @@
     {
       "id": "umum--pengetahuan--jenis-cable-tray-walkway",
       "kind": "longtail",
-      "status": "pending",
+      "status": "generated",
       "rank": 49,
       "buyer": "umum",
       "buyerLabel": "Pembeli Material PLTS (pengadaan, project manager, kontraktor)",
@@ -6434,7 +6440,8 @@
         "teknis"
       ],
       "sonushubLink": "https://sonushub.id/category/cable-trays-trunking-fittings-cr",
-      "priority": 95
+      "priority": 95,
+      "generatedAt": "2026-12-06T18:14:18.967Z"
     },
     {
       "id": "umum--pengetahuan--pipa-hdpe-conduit-kabel-plts",
