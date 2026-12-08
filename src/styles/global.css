@@ -6,10 +6,34 @@ html {
 
 body {
   @apply bg-white text-[#10283d];
+  overflow-x: clip;
 }
 
 section:not([data-sonus-section]) {
   @apply py-16 sm:py-20;
+}
+
+/* Prevent wide markdown content (tables, code, math, long URLs) from overflowing mobile viewports */
+.prose {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+.prose pre,
+.prose .katex-display {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 1023px) {
+  .prose table {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
 }
 
 /* Keep button-style links inside markdown prose legible */
