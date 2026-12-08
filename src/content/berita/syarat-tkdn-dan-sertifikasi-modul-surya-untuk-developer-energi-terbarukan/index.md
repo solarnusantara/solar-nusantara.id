@@ -5,9 +5,9 @@ description: "Syarat TKDN modul surya developer energi terbarukan: dokumen, sert
 heroImage: "./hero.webp"
 heroImageAlt: "Ilustrasi modul surya dengan stempel sertifikasi dan kaca pembesar"
 focusKeyphrase: "tkdn modul surya developer energi terbarukan"
-pubDate: "2026-11-29"
+pubDate: "2026-12-08"
 tags: ["developer", "modul-surya", "pengadaan-material", "teknis"]
-draft: true
+draft: false
 ---
 
 Syarat TKDN modul surya developer energi terbarukan kini menjadi penyaring pertama sebelum diskusi spesifikasi teknis dimulai. Developer tidak lagi cukup meminta datasheet berkapasitas tinggi; dokumen kandungan dalam negeri harus lengkap sejak tahap prakualifikasi pemasok. Sejak Permen ESDM No. 2 Tahun 2024, pemasangan PLTS atap tidak lagi dibatasi 100% dari daya terpasang pelanggan PLN, melainkan tunduk pada kuota PLN yang tersedia. Perubahan itu membuat perencanaan kapasitas lebih dinamis, tetapi tidak menghapus kewajiban TKDN pada proyek yang mensyaratkannya.

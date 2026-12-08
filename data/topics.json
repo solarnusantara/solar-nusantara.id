@@ -1108,7 +1108,7 @@
     {
       "id": "developer--pv-modul--mutu",
       "kind": "longtail",
-      "status": "generated",
+      "status": "published",
       "rank": 39,
       "buyer": "developer",
       "buyerLabel": "Developer Energi Terbarukan",
@@ -1126,7 +1126,8 @@
       ],
       "sonushubLink": "https://sonushub.id/category/pvx-solar-modules-sh",
       "priority": 90,
-      "generatedAt": "2026-11-29T18:07:56.803Z"
+      "generatedAt": "2026-11-29T18:07:56.803Z",
+      "publishedAt": "2026-12-08T01:23:06.598Z"
     },
     {
       "id": "developer--walkway-tray--panduan",
