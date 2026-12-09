@@ -5,9 +5,9 @@ description: "Panduan memilih walkway cable tray PLTS kawasan industri: kriteria
 heroImage: "./hero.webp"
 heroImageAlt: "Ilustrasi cable tray logam dan walkway atap dengan buku panduan tertutup di sampingnya"
 focusKeyphrase: "walkway cable tray plts kawasan industri"
-pubDate: "2026-11-29"
+pubDate: "2026-12-09"
 tags: ["kawasan-industri", "walkway-cable-tray", "pengadaan-material", "panduan"]
-draft: true
+draft: false
 ---
 
 Pengelola kawasan industri yang menyiapkan PLTS atap biasanya sudah menetapkan skema kepemilikan aset lebih dulu, lalu berhenti pada satu keputusan yang sama: bagaimana memilih walkway cable tray PLTS kawasan industri untuk seluruh blok bangunan dalam satu kontrak pengadaan. Keputusan ini menyangkut keselamatan jalur kabel, kemudahan inspeksi, dan kelancaran serah terima aset di akhir masa kontrak. Kesalahan memilih baru terasa saat pekerjaan pengkabelan DC dimulai dan rute antar-gudang belum siap. Karena itu, kriteria pemilihan sebaiknya disepakati sebelum dokumen tender EPC dikirim.

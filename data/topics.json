@@ -2910,7 +2910,7 @@
     {
       "id": "kawasan-industri--walkway-tray--panduan",
       "kind": "pillar",
-      "status": "generated",
+      "status": "published",
       "rank": 40,
       "buyer": "kawasan-industri",
       "buyerLabel": "Pengelola Kawasan Industri",
@@ -2928,7 +2928,8 @@
       ],
       "sonushubLink": "https://sonushub.id/category/cable-trays-trunking-fittings-cr",
       "priority": 48,
-      "generatedAt": "2026-11-29T18:08:31.323Z"
+      "generatedAt": "2026-11-29T18:08:31.323Z",
+      "publishedAt": "2026-12-09T01:23:06.647Z"
     },
     {
       "id": "kawasan-industri--walkway-tray--spesifikasi",
