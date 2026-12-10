@@ -5,9 +5,9 @@ description: "Panduan lini produk dan cara membaca spesifikasi modul surya Trina
 heroImage: "./hero.webp"
 heroImageAlt: "Ilustrasi modul surya dengan buku panduan tertutup di sampingnya"
 focusKeyphrase: "modul surya trina solar"
-pubDate: "2026-11-29"
+pubDate: "2026-12-10"
 tags: ["pengetahuan-material", "modul-surya", "merek", "teknis"]
-draft: true
+draft: false
 ---
 
 Modul surya Trina Solar berada dalam kategori material inti PLTS, yaitu modul fotovoltaik yang menerima cahaya dan menghasilkan listrik arus searah. Bagi pembeli material, langkah pertama bukan membandingkan seluruh pasar, tetapi memastikan lini mana yang masuk ruang lingkup proyek dan dokumen pengadaannya. Artikel ini membahas lini yang tercatat di SonusHUB dan cara membaca spesifikasi dari datasheet resmi.

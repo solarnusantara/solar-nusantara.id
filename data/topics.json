@@ -6568,7 +6568,7 @@
     {
       "id": "umum--merek--trina",
       "kind": "longtail",
-      "status": "generated",
+      "status": "published",
       "rank": 41,
       "buyer": "umum",
       "buyerLabel": "Pembeli Material PLTS (pengadaan, project manager, kontraktor)",
@@ -6587,7 +6587,8 @@
       ],
       "sonushubLink": "https://sonushub.id/category/pvx-solar-modules-sh",
       "priority": 95,
-      "generatedAt": "2026-11-29T18:11:47.521Z"
+      "generatedAt": "2026-11-29T18:11:47.521Z",
+      "publishedAt": "2026-12-10T01:23:06.312Z"
     },
     {
       "id": "umum--merek--huawei",
