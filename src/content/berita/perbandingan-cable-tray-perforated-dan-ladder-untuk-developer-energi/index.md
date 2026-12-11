@@ -5,9 +5,9 @@ description: "Perbandingan cable tray perforated ladder developer energi terbaru
 heroImage: "./hero.webp"
 heroImageAlt: "Ilustrasi dua varian cable tray logam dan walkway atap berdampingan dengan timbangan di antaranya"
 focusKeyphrase: "cable tray perforated ladder developer energi terbarukan"
-pubDate: "2026-11-29"
+pubDate: "2026-12-11"
 tags: ["developer", "walkway-cable-tray", "pengadaan-material", "teknis"]
-draft: true
+draft: false
 ---
 
 Bagi developer energi terbarukan, perbandingan cable tray perforated ladder developer energi terbarukan bukan pertanyaan estetika. Keputusan ini menentukan disipasi panas, kebersihan jalur kabel, dan kecepatan inspeksi di lapangan. Artikel ini langsung membahas kondisi proyek yang membuat salah satu jenis lebih tepat, tanpa mengulang dasar-dasar cable tray.
