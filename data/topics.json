@@ -308,7 +308,7 @@
     {
       "id": "epc--walkway-tray--pengadaan",
       "kind": "longtail",
-      "status": "pending",
+      "status": "generated",
       "rank": 56,
       "buyer": "epc",
       "buyerLabel": "Kontraktor EPC PLTS",
@@ -325,7 +325,8 @@
         "teknis"
       ],
       "sonushubLink": "https://sonushub.id/category/cable-trays-trunking-fittings-cr",
-      "priority": 60
+      "priority": 60,
+      "generatedAt": "2026-12-13T18:14:47.513Z"
     },
     {
       "id": "epc--walkway-tray--mutu",
@@ -789,7 +790,7 @@
     {
       "id": "epc--proyek--panduan",
       "kind": "pillar",
-      "status": "pending",
+      "status": "failed",
       "rank": 52,
       "buyer": "epc",
       "buyerLabel": "Kontraktor EPC PLTS",
@@ -806,7 +807,8 @@
         "panduan"
       ],
       "sonushubLink": "https://sonushub.id/kalkulator-panel-surya",
-      "priority": 50
+      "priority": 50,
+      "lastError": "failed 3 attempts"
     },
     {
       "id": "epc--proyek--spesifikasi",
@@ -1041,7 +1043,7 @@
     {
       "id": "developer--pv-modul--spesifikasi",
       "kind": "longtail",
-      "status": "pending",
+      "status": "generated",
       "rank": 54,
       "buyer": "developer",
       "buyerLabel": "Developer Energi Terbarukan",
@@ -1058,12 +1060,13 @@
         "teknis"
       ],
       "sonushubLink": "https://sonushub.id/category/pvx-solar-modules-sh",
-      "priority": 90
+      "priority": 90,
+      "generatedAt": "2026-12-13T18:13:04.081Z"
     },
     {
       "id": "developer--pv-modul--perbandingan",
       "kind": "longtail",
-      "status": "pending",
+      "status": "generated",
       "rank": 50,
       "buyer": "developer",
       "buyerLabel": "Developer Energi Terbarukan",
@@ -1080,7 +1083,8 @@
         "teknis"
       ],
       "sonushubLink": "https://sonushub.id/category/pvx-solar-modules-sh",
-      "priority": 90
+      "priority": 90,
+      "generatedAt": "2026-12-13T18:09:15.362Z"
     },
     {
       "id": "developer--pv-modul--pengadaan",
@@ -1844,7 +1848,7 @@
     {
       "id": "manufaktur--mounting-rel--perbandingan",
       "kind": "longtail",
-      "status": "pending",
+      "status": "failed",
       "rank": 55,
       "buyer": "manufaktur",
       "buyerLabel": "Industri Manufaktur",
@@ -1861,12 +1865,13 @@
         "teknis"
       ],
       "sonushubLink": "https://sonushub.id/category/mnt-pv-rail-mounting-hardware-sh",
-      "priority": 90
+      "priority": 90,
+      "lastError": "failed 3 attempts"
     },
     {
       "id": "manufaktur--mounting-rel--pengadaan",
       "kind": "longtail",
-      "status": "pending",
+      "status": "failed",
       "rank": 51,
       "buyer": "manufaktur",
       "buyerLabel": "Industri Manufaktur",
@@ -1883,7 +1888,8 @@
         "teknis"
       ],
       "sonushubLink": "https://sonushub.id/category/mnt-pv-rail-mounting-hardware-sh",
-      "priority": 90
+      "priority": 90,
+      "lastError": "failed 3 attempts"
     },
     {
       "id": "manufaktur--mounting-rel--mutu",
@@ -6266,7 +6272,7 @@
     {
       "id": "umum--pengetahuan--jenis-inverter-plts",
       "kind": "longtail",
-      "status": "pending",
+      "status": "generated",
       "rank": 53,
       "buyer": "umum",
       "buyerLabel": "Pembeli Material PLTS (pengadaan, project manager, kontraktor)",
@@ -6281,7 +6287,8 @@
         "teknis"
       ],
       "sonushubLink": "https://sonushub.id/category/inx-string-hybrid-inverters-sh",
-      "priority": 95
+      "priority": 95,
+      "generatedAt": "2026-12-13T18:10:46.580Z"
     },
     {
       "id": "umum--pengetahuan--perangkat-monitoring-plts",
