@@ -4,9 +4,9 @@ description: "Panduan teknis memilih baterai lithium PLTS hybrid: jenis LFP, NMC
 heroImage: "./hero.webp"
 heroImageAlt: "Ilustrasi inverter surya dengan buku panduan tertutup di sampingnya"
 focusKeyphrase: "baterai lithium plts hybrid"
-pubDate: "2026-12-06"
+pubDate: "2026-12-15"
 tags: ["pengetahuan-material", "inverter", "teknis"]
-draft: true
+draft: false
 ---
 
 Dalam sistem PLTS hybrid, baterai lithium PLTS hybrid adalah komponen penyimpan energi yang menentukan bagaimana pasokan listrik diatur dari modul surya, inverter, dan beban. Fungsinya bukan sekadar cadangan saat malam, tetapi menyimpan energi DC, menyeimbangkan fluktuasi produksi, dan mengatur pelepasan daya sesuai profil operasi. Bagi pembeli material, pemahaman atas jenis dan parameter baterai menjadi kunci sebelum spesifikasi dikunci. Artikel ini membahas kekhususan jenis baterai lithium untuk sistem hybrid dan hal yang perlu dicek saat pengadaan.

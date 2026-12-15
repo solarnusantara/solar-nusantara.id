@@ -6314,7 +6314,7 @@
     {
       "id": "umum--pengetahuan--baterai-lithium-plts-hybrid",
       "kind": "longtail",
-      "status": "generated",
+      "status": "published",
       "rank": 45,
       "buyer": "umum",
       "buyerLabel": "Pembeli Material PLTS (pengadaan, project manager, kontraktor)",
@@ -6330,7 +6330,8 @@
       ],
       "sonushubLink": "https://sonushub.id/category/inx-string-hybrid-inverters-sh",
       "priority": 95,
-      "generatedAt": "2026-12-06T18:11:33.863Z"
+      "generatedAt": "2026-12-06T18:11:33.863Z",
+      "publishedAt": "2026-12-15T01:23:07.752Z"
     },
     {
       "id": "umum--pengetahuan--jenis-mounting-plts",
