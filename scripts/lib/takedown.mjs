@@ -16,11 +16,10 @@
  */
 import { existsSync, rmSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
-import { callErp, REVIEW_URL } from './review-gate.mjs';
+import { callErp, TAKEDOWN_URL } from './erp.mjs';
 import { saveStore } from './topic-store.mjs';
 import { liveDir } from './articles.mjs';
 
-const TAKEDOWN_URL = new URL('takedowns', REVIEW_URL).href;
 const SLUG = /^[a-z0-9-]{1,200}$/;
 const ALREADY_GONE = 'folder sudah tidak ada di repo';
 

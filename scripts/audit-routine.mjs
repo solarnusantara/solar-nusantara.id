@@ -17,7 +17,7 @@
  *   links     external links in published articles (dead = 404/410 only)
  *   pipeline  ERPSonus token still accepted, draft stock, failed topics, last publish, disk
  *
- * Needs the same env as publish-drip (SEO_REVIEW_TOKEN; SEO_REVIEW_URL to override the host).
+ * Needs SEO_REVIEW_TOKEN in the env (SEO_REVIEW_URL to override the host); publish-drip itself does not.
  */
 import { readdirSync, readFileSync, writeFileSync, mkdirSync, existsSync, statfsSync } from 'node:fs';
 import { join } from 'node:path';
@@ -27,7 +27,7 @@ import { checkSeo, splitFrontmatter, parseFrontmatter, kindFromTags } from './li
 import { verifyExternalLinks } from './lib/fact-guard.mjs';
 import { LIVE_DIR } from './lib/articles.mjs';
 import { loadStore, readyDrafts } from './lib/topic-store.mjs';
-import { callErp, REVIEW_URL } from './lib/review-gate.mjs';
+import { callErp, REVIEW_URL, TAKEDOWN_URL } from './lib/erp.mjs';
 import {
 	Findings, blockedBots, sitemapLocs, isNoindex, hasOrganizationSchema, classifyLinkError,
 	daysBetween, checkScore, buildReport,
@@ -233,14 +233,14 @@ async function linkChecks() {
 // ----------------------------------------------------------------- pipeline ---
 async function pipelineChecks() {
 	if (!process.env.SEO_REVIEW_TOKEN) {
-		findings.add('critical', 'pipeline', ['erp-token-missing'], 'SEO_REVIEW_TOKEN tidak ada di env: publish berhenti');
+		findings.add('warn', 'pipeline', ['erp-token-missing'], 'SEO_REVIEW_TOKEN tidak ada di env: permintaan hapus artikel dan laporan audit tidak sampai ke ERPSonus');
 	} else {
 		try {
-			await callErp(REVIEW_URL);
+			await callErp(TAKEDOWN_URL);
 			metrics.erp_review_ok = 1;
 		} catch (e) {
 			metrics.erp_review_ok = 0;
-			findings.add('critical', 'pipeline', ['erp-review-unavailable'], 'ERPSonus menolak atau tidak terjangkau: publish berhenti sampai ini beres', { detail: e.message });
+			findings.add('warn', 'pipeline', ['erp-review-unavailable'], 'ERPSonus menolak atau tidak terjangkau: permintaan hapus artikel belum bisa dijalankan', { detail: e.message });
 		}
 	}
 

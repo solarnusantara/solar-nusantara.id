@@ -7,8 +7,7 @@
  *   legacy                          (articles of the old matrix, outside the queue)
  *
  * `generated` means a finished draft is waiting in drafts/berita for its publish slot.
- * A reviewer approves or rejects it in ERPSonus before it may publish (lib/review-gate.mjs); the gates in
- * generate-article.mjs and publish-drip.mjs still apply.
+ * There is no human review step: the gates in generate-article.mjs and publish-drip.mjs decide.
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 

@@ -3,9 +3,9 @@
 Cara kerja pabrik artikel di server dan ritme terbitnya. Pasar yang dituju dibahas di
 `docs/MARKET.md`.
 
-Diperbarui 2026-10-29. Perubahan dari versi sebelumnya: **ada review manusia lagi** di antara
-generate dan publish (bagian 2b). Artikel harus lolos gate mesin *dan* disetujui reviewer di
-ERPSonus sebelum terbit, empat per minggu. Draft tinggal di folder tersendiri, `drafts/berita/`.
+Diperbarui 2026-12-15. Perubahan dari versi sebelumnya: **review manusia dihapus** (bagian 2b).
+Draft yang lolos gate mesin terbit sendiri, empat per minggu. Draft tinggal di folder
+tersendiri, `drafts/berita/`.
 
 ---
 
@@ -50,8 +50,8 @@ topik pending -> draft di drafts/berita/ -> artikel di src/content/berita/
    generate            publish
 ```
 
-Empat terbit per minggu, satu per hari kerja Selasa sampai Jumat. Di antara generate dan
-publish ada review manusia (2b).
+Empat terbit per minggu, satu per hari kerja Selasa sampai Jumat. Tidak ada review manusia
+di antara generate dan publish (2b).
 
 Dua hal membuat ritme ini bertahan sendiri:
 
@@ -69,38 +69,31 @@ empat tertulis (dengan batas tambahan).
 
 ---
 
-## 2b. Review manusia
+## 2b. Tanpa review manusia
 
-```
-generate (Senin 02:07)   draft lahir; sinkronisasi ERPSonus 10:00 WIB memunculkannya di tab Review
-reviewer                 ERPSonus > SEO Marketing > Review: baca draft, Setujui atau Tolak (admin)
-publish (Selasa-Jumat)   menarik keputusan dari ERPSonus, lalu:
-```
+Tidak ada langkah persetujuan antara generate dan publish. Draft berstatus `generated` yang
+lolos gate mesin (bagian 4) terbit menurut `rank`, satu per run. ERPSonus tidak dibutuhkan
+untuk menerbitkan: kalau ERP mati atau token salah, publish tetap jalan.
 
-| Keputusan | Akibatnya |
-|---|---|
-| disetujui | draft boleh terbit, urutan tetap menurut `rank` |
-| belum diputuskan | tidak terbit. Run dicatat `awaiting-review`; tab Ringkasan memperingatkan |
-| ditolak | topik kembali `pending`, folder draft dihapus (commit `review: ...`), alasan disimpan di `reviewNote` dan dimasukkan ke prompt generate berikutnya |
+Yang menggantikan reviewer:
 
-Keputusan disimpan di tabel `seo_reviews` ERPSonus dan ditarik lewat
-`GET /api/seo/review-decisions` (bearer `SEO_REVIEW_TOKEN`). Setelah dijalankan pipeline
-mengirim ack, sehingga draft baru dengan slug yang sama mulai dari "menunggu". `generate` juga
-menjalankan penolakan di awal run supaya draft yang ditolak dihitung sebagai stok yang kurang.
+- **Gate mesin** di generate dan di publish (bagian 4). Yang tidak dijaga gate mana pun: nomor
+  standar (IEC, SNI), spesifikasi produk, dan kelayakan sebuah artikel dikirim ke calon klien.
+- **Pratinjau** `/pratinjau/` menampilkan draft dua minggu ke depan, jadi masih bisa dibaca
+  sebelum terbit.
+- **Takedown** (2c) menghapus artikel tayang dari ERPSonus, paling lambat di run kerja berikutnya.
+- **`PUBLISH_NOT_BEFORE`** (bagian 7) menahan semua terbitan.
+- **Menarik satu draft**: ubah `status`-nya di `data/topics.json` dari `generated` ke status lain.
 
-- **Gagal tertutup.** Kalau ERPSonus tidak terjangkau atau token salah, publish tidak
-  menerbitkan apa pun (outcome `review-unavailable`, exit 1). Generate tetap jalan.
-- **Alasan penolakan tampil di repo publik** (`reviewNote` di `data/topics.json`).
-- Env di server: `SEO_REVIEW_TOKEN`, nilainya sama dengan token yang diisi admin di ERPSonus
-  (SEO Marketing > Pengaturan > Token pipeline artikel; tidak perlu akses root), opsional
-  `SEO_REVIEW_URL` untuk mengganti host (default `https://app.sonus.id/api/seo/review-decisions`).
-- Draft yang sudah ada saat gerbang ini dipasang dianggap disetujui (migrasi ERPSonus 252).
+Env `SEO_REVIEW_TOKEN` (dan opsional `SEO_REVIEW_URL`) masih dipakai, tetapi hanya oleh takedown
+(2c) dan audit mingguan (bagian 10). Namanya dipertahankan supaya file env di server tidak
+perlu diubah.
 
 ## 2c. Menghapus artikel yang sudah tayang
 
 Admin meminta penghapusan di ERPSonus (SEO Marketing > Artikel > buka artikel > Kelola artikel > Hapus).
 ERP hanya mencatat permintaan di `seo_takedowns`; pipeline menjalankannya di awal run **generate
-(Senin) dan publish (Selasa-Jumat)** lewat `GET /api/seo/takedowns` (bearer yang sama dengan review),
+(Senin) dan publish (Selasa-Jumat)** lewat `GET /api/seo/takedowns` (bearer `SEO_REVIEW_TOKEN`),
 jadi hapus terjadi paling lambat di run kerja berikutnya, lalu situs menjawab 404 setelah deploy.
 
 | Hasil | Akibatnya |
@@ -171,8 +164,7 @@ foldernya dari `drafts/berita/` ke `src/content/berita/`, lalu `npm run check` d
 
 ## 4. Gate mesin
 
-Reviewer manusia memutuskan di ERPSonus (2b), tetapi reviewer tidak diminta menggantikan
-gate: **gate mesin tetap penjaga yang menolak pelanggaran aturan**, dan ada di dua tempat: di dalam loop generate dan sekali lagi saat publish.
+Tidak ada reviewer manusia (2b), jadi **gate mesin adalah satu-satunya penjaga yang menolak pelanggaran aturan**, dan ada di dua tempat: di dalam loop generate dan sekali lagi saat publish.
 
 **Gate 1 - struktur** (`npm run check`, juga `prebuild`). Slug, panjang description,
 duplikat metadata, `$` tanpa escape, alt gambar, dan **hero**: artikel yang tayang wajib punya
@@ -331,7 +323,7 @@ sampai tanggal itu. Hapus barisnya untuk melepas.
 | Tanggal tidak valid | **menolak terbit** (status 1); menganggap tahanan rusak sebagai "tidak ada tahanan" berarti menerbitkan tepat saat tahanan salah tulis |
 | Tahanan lewat | lanjut normal |
 
-Tahanan ini rem darurat di atas review (2b), yang hanya menyaring draft satu per satu: kalau
+Tahanan ini rem darurat, karena tidak ada review yang menyaring draft satu per satu: kalau
 Anda melihat artikel bermasalah yang sudah tayang, set tanggalnya, perbaiki, baru lepas.
 
 Menerbitkan ke dalam rollout *spam update* Google yang menyasar konten skala besar
@@ -433,7 +425,7 @@ masih terbuka dibanding minggu lalu. Salinan ada di `data/audit/<tanggal>.json` 
 | links | tautan eksternal semua artikel. Hanya 404/410 yang disebut mati; 403/429/5xx hanya info |
 | pipeline | token ERPSonus masih diterima, stok draf, topik `failed`, umur artikel terakhir, disk |
 
-Kritis: token ERPSonus hilang atau ditolak (publish berhenti diam-diam), stok draf nol, `/pratinjau/`
+Kritis: stok draf nol, `/pratinjau/`
 bisa terindeks, build atau beranda gagal. Run menyala-merah di log (`exit 1`) bila ada temuan kritis
 atau pengiriman ke ERPSonus gagal.
 
@@ -443,7 +435,8 @@ node scripts/audit-routine.mjs --skip-build --skip-live --skip-links   # hanya y
 tail -30 ~/sn-audit.log
 ```
 
-Token memakai `SEO_REVIEW_TOKEN` yang sama dengan review. `geo_subset_score` hanya subset yang bisa
+Token ERPSonus hilang atau ditolak hanya berstatus peringatan (publish tidak bergantung padanya; yang
+terhenti adalah takedown dan pengiriman laporan ini). Token memakai `SEO_REVIEW_TOKEN`. `geo_subset_score` hanya subset yang bisa
 dicek mesin (bot AI di robots, llms.txt, schema, sitemap); bandingkan dengan dirinya sendiri dari
 minggu ke minggu, bukan dengan skor `/geo` penuh. Jadwal ini hanya terpasang oleh `setup.sh` mode
 cron; di mode systemd belum ada unit-nya.
