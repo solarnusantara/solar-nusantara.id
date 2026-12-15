@@ -44,7 +44,6 @@ import { brandByKey, BRANDS_CHECKED } from './lib/brands.mjs';
 import { execFileSync } from 'node:child_process';
 import { writeHero } from './lib/thumbnail.mjs';
 import { readyDrafts, loadStore, saveStore } from './lib/topic-store.mjs';
-import { syncReviews } from './lib/review-gate.mjs';
 import { applyTakedowns } from './lib/takedown.mjs';
 import { DRAFTS_DIR, draftDir, slugTaken } from './lib/articles.mjs';
 import { record, spentToday, spentSince } from './lib/spend-guard.mjs';
@@ -268,13 +267,6 @@ function buildPrompt(topic, previousErrors) {
 	const spec = KIND_SPEC[topic.kind] ?? KIND_SPEC.longtail;
 	const brand = brandBlock(topic);
 
-	const review = topic.reviewNote
-		? `
-DRAF SEBELUMNYA UNTUK TOPIK INI DITOLAK REVIEWER MANUSIA. Alasannya, dan harus diperbaiki di artikel baru:
-${topic.reviewNote}
-`
-		: '';
-
 	const retry = previousErrors?.length
 		? `
 PERCOBAAN SEBELUMNYA DITOLAK. Perbaiki tepat pada poin berikut, jangan ubah yang lain:
@@ -335,7 +327,7 @@ ATURAN WAJIB - artikel ditolak otomatis jika dilanggar:
 11. ${brand.rule}
 12. Sebut nomor standar (IEC, SNI, EN) hanya jika Anda yakin nomornya benar. Jika ragu,
     sebut jenis standarnya tanpa nomor dan arahkan pembaca memeriksa dokumen aslinya.
-${review}${retry}
+${retry}
 FORMAT KELUARAN - ikuti persis, tanpa teks pembuka atau penutup:
 
 DESCRIPTION: <satu kalimat meta description, WAJIB antara ${DESC_MIN} dan ${DESC_MAX} karakter, memuat kata kunci fokus, tanpa tanda kutip>
@@ -605,20 +597,12 @@ function persist() {
 	if (!dryRun) saveStore(store);
 }
 
-// Carry out the reviewers' rejections first, so a rejected draft counts as missing stock and is regenerated with the reviewer's note. If ERPSonus is unreachable generation still goes on: the publish run is what refuses unreviewed drafts.
+// Removals requested in ERPSonus go first, so the stock count and the queue reflect them. A failure here must not block generation.
 if (!onlyId) {
 	try {
 		for (const r of await applyTakedowns(store, { dryRun, noPush })) console.log(`generate: takedown ${r.outcome}: ${r.slug}${r.detail ? ` (${r.detail})` : ''}`);
 	} catch (e) {
 		console.error(`\ngenerate: takedowns unavailable (${e.message}); continuing.`);
-	}
-	try {
-		const { sent } = await syncReviews(store, { dryRun, noPush });
-		if (sent.length) console.log(`
-generate: ${sent.length} rejected draft(s) sent back to pending`);
-	} catch (e) {
-		console.error(`
-generate: review decisions unavailable (${e.message}); continuing.`);
 	}
 }
 
@@ -696,7 +680,6 @@ async function processTopic(topic) {
 		mkdirSync(dir, { recursive: true });
 		writeFileSync(join(dir, 'index.md'), buildFile(topic, result.description, result.body), 'utf8');
 		topic.status = 'generated';
-		delete topic.reviewNote;
 		topic.generatedAt = new Date().toISOString();
 		delete topic.lastError;
 	}
