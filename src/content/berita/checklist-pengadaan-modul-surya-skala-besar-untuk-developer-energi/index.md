@@ -5,9 +5,9 @@ description: "Checklist pengadaan modul surya developer energi terbarukan: verif
 heroImage: "./hero.webp"
 heroImageAlt: "Ilustrasi modul surya dalam peti kayu di atas palet dengan papan jepit berisi daftar centang"
 focusKeyphrase: "pengadaan modul surya developer energi terbarukan"
-pubDate: "2026-12-06"
+pubDate: "2026-12-16"
 tags: ["developer", "modul-surya", "pengadaan-material", "teknis"]
-draft: true
+draft: false
 ---
 
 Kesalahan pengadaan yang paling mahal jarang lahir dari meja negosiasi. Kesalahan itu terjadi jauh lebih awal, ketika modul dipilih hanya dari brosur ringkas lalu pesanan diterbitkan tanpa verifikasi laporan uji dan toleransi daya. Pada proyek skala besar, satu selisih toleransi atau satu lot yang tidak sesuai datasheet akan terbawa ke seluruh perhitungan produksi energi dan kontrak O&M. Checklist pengadaan modul surya developer energi terbarukan di bawah ini disusun untuk menutup celah itu sebelum PO diterbitkan.

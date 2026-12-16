@@ -1089,7 +1089,7 @@
     {
       "id": "developer--pv-modul--pengadaan",
       "kind": "longtail",
-      "status": "generated",
+      "status": "published",
       "rank": 46,
       "buyer": "developer",
       "buyerLabel": "Developer Energi Terbarukan",
@@ -1107,7 +1107,8 @@
       ],
       "sonushubLink": "https://sonushub.id/category/pvx-solar-modules-sh",
       "priority": 90,
-      "generatedAt": "2026-12-06T18:11:32.936Z"
+      "generatedAt": "2026-12-06T18:11:32.936Z",
+      "publishedAt": "2026-12-16T01:23:14.554Z"
     },
     {
       "id": "developer--pv-modul--mutu",
