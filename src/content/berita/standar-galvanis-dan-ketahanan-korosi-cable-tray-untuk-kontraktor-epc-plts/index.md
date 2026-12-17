@@ -5,9 +5,9 @@ description: "Panduan standar galvanis cable tray kontraktor EPC PLTS: uji lapis
 heroImage: "./hero.webp"
 heroImageAlt: "Ilustrasi cable tray logam dan walkway atap dengan stempel sertifikasi dan kaca pembesar"
 focusKeyphrase: "galvanis cable tray kontraktor epc"
-pubDate: "2026-12-06"
+pubDate: "2026-12-17"
 tags: ["epc", "walkway-cable-tray", "pengadaan-material", "teknis"]
-draft: true
+draft: false
 ---
 
 Standar galvanis cable tray kontraktor EPC PLTS mengacu pada kombinasi spesifikasi sistem cable tray, mutu pelapisan, dan bukti uji yang dapat diaudit. Untuk proyek PLTS, cable tray berada di area luar ruang yang terpapar hujan, UV, kelembapan, dan pada lokasi tertentu kabut garam. Karena itu, spesifikasi tidak cukup menulis “galvanis” tanpa metode pelapisan, kelas beban, dan kategori korosivitas. Kontraktor EPC perlu menetapkan standar ini sejak tahap enquiry agar pemasok menawarkan produk yang setara.

@@ -331,7 +331,7 @@
     {
       "id": "epc--walkway-tray--mutu",
       "kind": "longtail",
-      "status": "generated",
+      "status": "published",
       "rank": 48,
       "buyer": "epc",
       "buyerLabel": "Kontraktor EPC PLTS",
@@ -349,7 +349,8 @@
       ],
       "sonushubLink": "https://sonushub.id/category/cable-trays-trunking-fittings-cr",
       "priority": 60,
-      "generatedAt": "2026-12-06T18:12:29.246Z"
+      "generatedAt": "2026-12-06T18:12:29.246Z",
+      "publishedAt": "2026-12-17T01:23:07.029Z"
     },
     {
       "id": "epc--inverter--panduan",
