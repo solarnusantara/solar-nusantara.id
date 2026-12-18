@@ -4,9 +4,9 @@ description: "Panduan memilih jenis cable tray walkway untuk PLTS atap: ciri tia
 heroImage: "./hero.webp"
 heroImageAlt: "Ilustrasi cable tray logam dan walkway atap dengan buku panduan tertutup di sampingnya"
 focusKeyphrase: "jenis cable tray walkway"
-pubDate: "2026-12-06"
+pubDate: "2026-12-18"
 tags: ["pengetahuan-material", "walkway-cable-tray", "teknis"]
-draft: true
+draft: false
 ---
 
 Pada PLTS atap, jalur kabel menentukan kerapian, keamanan, dan kemudahan pemeliharaan sistem. Kabel DC dari string modul, kabel AC menuju panel distribusi, serta kabel komunikasi dan grounding perlu dijaga jaraknya dan dilindungi secara mekanis. Di sinilah pemahaman atas jenis cable tray walkway menjadi bekal awal bagi tim pengadaan sebelum menyusun spesifikasi. Pilihan yang tepat menjaga aliran udara pendingin kabel tetap baik sekaligus memudahkan inspeksi berkala di area atap yang aksesnya terbatas.

@@ -6438,7 +6438,7 @@
     {
       "id": "umum--pengetahuan--jenis-cable-tray-walkway",
       "kind": "longtail",
-      "status": "generated",
+      "status": "published",
       "rank": 49,
       "buyer": "umum",
       "buyerLabel": "Pembeli Material PLTS (pengadaan, project manager, kontraktor)",
@@ -6454,7 +6454,8 @@
       ],
       "sonushubLink": "https://sonushub.id/category/cable-trays-trunking-fittings-cr",
       "priority": 95,
-      "generatedAt": "2026-12-06T18:14:18.967Z"
+      "generatedAt": "2026-12-06T18:14:18.967Z",
+      "publishedAt": "2026-12-18T01:23:11.549Z"
     },
     {
       "id": "umum--pengetahuan--pipa-hdpe-conduit-kabel-plts",
