@@ -147,7 +147,7 @@
     {
       "id": "epc--pv-modul--spesifikasi",
       "kind": "longtail",
-      "status": "pending",
+      "status": "generated",
       "rank": 58,
       "buyer": "epc",
       "buyerLabel": "Kontraktor EPC PLTS",
@@ -164,7 +164,8 @@
         "teknis"
       ],
       "sonushubLink": "https://sonushub.id/category/pvx-solar-modules-sh",
-      "priority": 90
+      "priority": 90,
+      "generatedAt": "2026-12-20T18:08:03.327Z"
     },
     {
       "id": "epc--pv-modul--perbandingan",
@@ -1162,7 +1163,7 @@
     {
       "id": "developer--walkway-tray--spesifikasi",
       "kind": "longtail",
-      "status": "pending",
+      "status": "generated",
       "rank": 60,
       "buyer": "developer",
       "buyerLabel": "Developer Energi Terbarukan",
@@ -1179,7 +1180,8 @@
         "teknis"
       ],
       "sonushubLink": "https://sonushub.id/category/cable-trays-trunking-fittings-cr",
-      "priority": 60
+      "priority": 60,
+      "generatedAt": "2026-12-20T18:08:52.926Z"
     },
     {
       "id": "developer--walkway-tray--perbandingan",
@@ -1828,7 +1830,7 @@
     {
       "id": "manufaktur--mounting-rel--spesifikasi",
       "kind": "longtail",
-      "status": "pending",
+      "status": "failed",
       "rank": 59,
       "buyer": "manufaktur",
       "buyerLabel": "Industri Manufaktur",
@@ -1845,7 +1847,8 @@
         "teknis"
       ],
       "sonushubLink": "https://sonushub.id/category/mnt-pv-rail-mounting-hardware-sh",
-      "priority": 90
+      "priority": 90,
+      "lastError": "failed 3 attempts"
     },
     {
       "id": "manufaktur--mounting-rel--perbandingan",
@@ -6213,7 +6216,7 @@
     {
       "id": "umum--pengetahuan--jenis-modul-surya",
       "kind": "longtail",
-      "status": "pending",
+      "status": "generated",
       "rank": 61,
       "buyer": "umum",
       "buyerLabel": "Pembeli Material PLTS (pengadaan, project manager, kontraktor)",
@@ -6229,7 +6232,8 @@
         "teknis"
       ],
       "sonushubLink": "https://sonushub.id/category/pvx-solar-modules-sh",
-      "priority": 95
+      "priority": 95,
+      "generatedAt": "2026-12-20T18:10:27.792Z"
     },
     {
       "id": "umum--pengetahuan--teknologi-sel-surya",
@@ -6398,7 +6402,7 @@
     {
       "id": "umum--pengetahuan--jenis-kabel-ac-plts",
       "kind": "longtail",
-      "status": "pending",
+      "status": "generated",
       "rank": 57,
       "buyer": "umum",
       "buyerLabel": "Pembeli Material PLTS (pengadaan, project manager, kontraktor)",
@@ -6413,7 +6417,8 @@
         "teknis"
       ],
       "sonushubLink": "https://sonushub.id/category/crx-ac-power-cable-sh",
-      "priority": 95
+      "priority": 95,
+      "generatedAt": "2026-12-20T18:07:45.629Z"
     },
     {
       "id": "umum--pengetahuan--kabel-grounding-plts",
