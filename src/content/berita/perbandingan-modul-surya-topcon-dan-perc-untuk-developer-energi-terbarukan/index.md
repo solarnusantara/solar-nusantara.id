@@ -5,9 +5,9 @@ description: "Perbandingan modul surya TOPCon dan PERC untuk developer energi te
 heroImage: "./hero.webp"
 heroImageAlt: "Ilustrasi dua varian modul surya berdampingan dengan timbangan di antaranya"
 focusKeyphrase: "modul surya topcon perc developer energi terbarukan"
-pubDate: "2026-12-13"
+pubDate: "2026-12-22"
 tags: ["developer", "modul-surya", "pengadaan-material", "teknis"]
-draft: true
+draft: false
 ---
 
 Developer energi terbarukan yang sedang menyusun spesifikasi proyek biasanya berhenti pada satu pilihan: memakai modul surya TOPCon atau tetap pada PERC. Keduanya masih tersedia di pasar dan sama-sama memenuhi kebutuhan dasar PLTS. Perbedaannya terletak pada arsitektur sel dan konsekuensi teknisnya, bukan pada kelayakan pemasangan. Artikel turunan ini mempersempit bahasan pada kriteria yang dipakai saat menyusun shortlist modul surya TOPCon PERC developer energi terbarukan.
