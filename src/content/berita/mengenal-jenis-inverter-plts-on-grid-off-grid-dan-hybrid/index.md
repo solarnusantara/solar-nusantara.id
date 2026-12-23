@@ -4,9 +4,9 @@ description: "Panduan teknis memilih jenis inverter PLTS on-grid, off-grid, dan 
 heroImage: "./hero.webp"
 heroImageAlt: "Ilustrasi inverter surya dengan buku panduan tertutup di sampingnya"
 focusKeyphrase: "jenis inverter plts"
-pubDate: "2026-12-13"
+pubDate: "2026-12-23"
 tags: ["pengetahuan-material", "inverter", "teknis"]
-draft: true
+draft: false
 ---
 
 Inverter adalah antarmuka daya pada PLTS: ia mengubah listrik DC dari modul menjadi AC yang aman dipakai beban, sekaligus mengatur titik kerja MPPT, proteksi, dan interaksi dengan sumber lain. Bagi pembeli material, keputusan tidak berhenti pada merek atau kapasitas; konfigurasi jaringan, baterai, dan skema operasi menentukan tipe perangkat yang harus diadakan. Pembahasan ini langsung menuju perbedaan praktis antartipe agar spesifikasi pengadaan tidak salah arah.

@@ -6279,7 +6279,7 @@
     {
       "id": "umum--pengetahuan--jenis-inverter-plts",
       "kind": "longtail",
-      "status": "generated",
+      "status": "published",
       "rank": 53,
       "buyer": "umum",
       "buyerLabel": "Pembeli Material PLTS (pengadaan, project manager, kontraktor)",
@@ -6295,7 +6295,8 @@
       ],
       "sonushubLink": "https://sonushub.id/category/inx-string-hybrid-inverters-sh",
       "priority": 95,
-      "generatedAt": "2026-12-13T18:10:46.580Z"
+      "generatedAt": "2026-12-13T18:10:46.580Z",
+      "publishedAt": "2026-12-23T01:23:12.287Z"
     },
     {
       "id": "umum--pengetahuan--perangkat-monitoring-plts",

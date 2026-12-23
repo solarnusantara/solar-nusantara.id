@@ -39,3 +39,4 @@
 {"t":"2026-12-18T01:23:11.562Z","job":"publish","outcome":"ok","published":["mengenal-jenis-cable-tray-dan-walkway-pada-plts-atap"],"held":[]}
 {"t":"2026-12-20T18:10:28.285Z","job":"generate","outcome":"ok","stock":4,"target":4,"written":["mengenal-jenis-kabel-ac-plts-nyy-nyyhy-nya-dan-n2xy","membaca-datasheet-dan-spesifikasi-modul-surya-untuk-kontraktor-epc-plts","spesifikasi-cable-tray-dan-walkway-atap-plts-untuk-developer-energi","mengenal-jenis-modul-surya-monokristalin-polikristalin-thin-film"],"rejected":[{"slug":"spesifikasi-teknis-mounting-rel-atap-plts-untuk-industri-manufaktur","reason":"failed 3 attempts"}],"tokens":99700}
 {"t":"2026-12-22T01:23:10.070Z","job":"publish","outcome":"ok","published":["perbandingan-modul-surya-topcon-dan-perc-untuk-developer-energi-terbarukan"],"held":[]}
+{"t":"2026-12-23T01:23:12.334Z","job":"publish","outcome":"ok","published":["mengenal-jenis-inverter-plts-on-grid-off-grid-dan-hybrid"],"held":[]}
