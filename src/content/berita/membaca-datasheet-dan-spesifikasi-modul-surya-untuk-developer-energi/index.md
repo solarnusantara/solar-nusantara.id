@@ -5,9 +5,9 @@ description: "Panduan membaca datasheet modul surya developer energi terbarukan:
 heroImage: "./hero.webp"
 heroImageAlt: "Ilustrasi modul surya dengan penggaris, jangka sorong, dan lembar gambar teknis"
 focusKeyphrase: "datasheet modul surya developer energi terbarukan"
-pubDate: "2026-12-13"
+pubDate: "2026-12-24"
 tags: ["developer", "modul-surya", "pengadaan-material", "teknis"]
-draft: true
+draft: false
 ---
 
 Dalam pengadaan PLTS skala komersial, kesalahan teknis sering muncul bukan karena modulnya buruk, melainkan karena datasheet dibaca terlalu cepat. Bagi developer energi terbarukan, datasheet modul surya developer energi terbarukan adalah dokumen rekayasa untuk membandingkan desain, risiko, dan integrasi sistem—bukan sekadar lembar jualan berisi angka watt puncak. Parameter yang paling sering salah dibaca adalah daya puncak pada STC, koefisien suhu, tegangan sistem maksimum, arus string, dan rentang MPPT inverter. Angka STC bukan janji produksi harian; ia adalah kondisi laboratorium, sehingga developer perlu memeriksa NOCT atau NMOT, toleransi daya, serta derating suhu di lokasi proyek.
