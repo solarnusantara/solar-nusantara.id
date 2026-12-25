@@ -5,9 +5,9 @@ description: "Checklist pengadaan walkway cable tray kontraktor EPC PLTS: rute, 
 heroImage: "./hero.webp"
 heroImageAlt: "Ilustrasi cable tray logam dan walkway atap dalam peti kayu di atas palet dengan papan jepit berisi daftar centang"
 focusKeyphrase: "pengadaan walkway cable tray kontraktor epc"
-pubDate: "2026-12-13"
+pubDate: "2026-12-25"
 tags: ["epc", "walkway-cable-tray", "pengadaan-material", "teknis"]
-draft: true
+draft: false
 ---
 
 Kesalahan paling mahal dalam pengadaan walkway dan cable tray di proyek PLTS biasanya bukan soal memilih pemasok yang salah, melainkan soal urutan dan kelengkapan. Tray tiba setelah rute kabel dikunci di gambar for construction, walkway datang dengan perlindungan permukaan yang tidak sesuai kelas korosi lokasi, dan bracket pengganti baru dipesan saat tim instalasi sudah di atap. Dalam pengadaan walkway cable tray kontraktor EPC PLTS, waktu, spesifikasi, dan kelengkapan aksesori adalah tiga hal yang paling sering bocor.

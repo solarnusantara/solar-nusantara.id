@@ -309,7 +309,7 @@
     {
       "id": "epc--walkway-tray--pengadaan",
       "kind": "longtail",
-      "status": "generated",
+      "status": "published",
       "rank": 56,
       "buyer": "epc",
       "buyerLabel": "Kontraktor EPC PLTS",
@@ -327,7 +327,8 @@
       ],
       "sonushubLink": "https://sonushub.id/category/cable-trays-trunking-fittings-cr",
       "priority": 60,
-      "generatedAt": "2026-12-13T18:14:47.513Z"
+      "generatedAt": "2026-12-13T18:14:47.513Z",
+      "publishedAt": "2026-12-25T01:23:05.811Z"
     },
     {
       "id": "epc--walkway-tray--mutu",
