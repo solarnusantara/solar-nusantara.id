@@ -4,9 +4,9 @@ description: "Panduan singkat jenis kabel AC PLTS: ciri, kelebihan, keterbatasan
 heroImage: "./hero.webp"
 heroImageAlt: "Ilustrasi gulungan kabel daya AC berinti banyak dengan sepatu kabel dengan buku panduan tertutup di sampingnya"
 focusKeyphrase: "jenis kabel ac plts"
-pubDate: "2026-12-20"
+pubDate: "2026-12-29"
 tags: ["pengetahuan-material", "kabel-ac", "teknis"]
-draft: true
+draft: false
 ---
 
 Di dalam sistem PLTS, kabel AC adalah jalur keluaran setelah inverter, yang menghubungkan inverter ke panel distribusi, titik interkoneksi, atau jaringan internal bangunan. Karena bekerja pada sisi tegangan rendah dengan arus besar, pemilihan kabel di segmen ini menentukan keandalan operasi jangka panjang. Bagi tim pengadaan, langkah awal yang praktis adalah mengenali jenis kabel AC PLTS yang lazim dipakai di proyek: NYY, NYYHY, NYA, dan N2XY. Keempatnya memiliki konstruksi isolasi dan selubung yang berbeda, sehingga tidak bisa dipertukarkan begitu saja antar segmen instalasi.
