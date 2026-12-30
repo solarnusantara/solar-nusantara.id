@@ -5,9 +5,9 @@ description: "Panduan membaca datasheet modul surya kontraktor EPC: parameter sa
 heroImage: "./hero.webp"
 heroImageAlt: "Ilustrasi modul surya dengan penggaris, jangka sorong, dan lembar gambar teknis"
 focusKeyphrase: "datasheet modul surya kontraktor epc"
-pubDate: "2026-12-20"
+pubDate: "2026-12-30"
 tags: ["epc", "modul-surya", "pengadaan-material", "teknis"]
-draft: true
+draft: false
 ---
 
 Dalam pengadaan proyek, datasheet modul surya kontraktor EPC sering dibaca terburu-buru sehingga parameter yang tampak kecil justru mengubah desain string, naungan, dan kinerja sistem. Kontraktor EPC tidak perlu diajari ulang dasar fotovoltaik; yang dibutuhkan adalah cara cepat memisahkan angka yang relevan untuk desain dan pengadaan. Artikel ini membahas parameter yang paling sering salah tafsir, cara membaca tabel datasheet, dan pertanyaan yang perlu dilontarkan ke pemasok.

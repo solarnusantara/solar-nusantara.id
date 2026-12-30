@@ -147,7 +147,7 @@
     {
       "id": "epc--pv-modul--spesifikasi",
       "kind": "longtail",
-      "status": "generated",
+      "status": "published",
       "rank": 58,
       "buyer": "epc",
       "buyerLabel": "Kontraktor EPC PLTS",
@@ -165,7 +165,8 @@
       ],
       "sonushubLink": "https://sonushub.id/category/pvx-solar-modules-sh",
       "priority": 90,
-      "generatedAt": "2026-12-20T18:08:03.327Z"
+      "generatedAt": "2026-12-20T18:08:03.327Z",
+      "publishedAt": "2026-12-30T01:23:05.404Z"
     },
     {
       "id": "epc--pv-modul--perbandingan",
