@@ -5,9 +5,9 @@ description: "Panduan membaca spesifikasi cable tray developer energi terbarukan
 heroImage: "./hero.webp"
 heroImageAlt: "Ilustrasi cable tray logam dan walkway atap dengan penggaris, jangka sorong, dan lembar gambar teknis"
 focusKeyphrase: "spesifikasi cable tray developer energi terbarukan"
-pubDate: "2026-12-20"
+pubDate: "2026-12-31"
 tags: ["developer", "walkway-cable-tray", "pengadaan-material", "teknis"]
-draft: true
+draft: false
 ---
 
 Pada penawaran cable tray untuk atap PLTS, empat angka paling sering salah dibaca: beban kerja, jarak tumpuan, tebal material, dan kelas coating. Keempatnya biasanya tercantum, tetapi dibaca sebagai satu angka tunggal tanpa melihat kondisi pengujiannya. Akibatnya, spesifikasi cable tray developer energi terbarukan yang tampak setara di atas kertas bisa berbeda jauh saat dipasang di atap.
