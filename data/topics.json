@@ -6226,7 +6226,7 @@
     {
       "id": "umum--pengetahuan--jenis-modul-surya",
       "kind": "longtail",
-      "status": "generated",
+      "status": "published",
       "rank": 61,
       "buyer": "umum",
       "buyerLabel": "Pembeli Material PLTS (pengadaan, project manager, kontraktor)",
@@ -6243,7 +6243,8 @@
       ],
       "sonushubLink": "https://sonushub.id/category/pvx-solar-modules-sh",
       "priority": 95,
-      "generatedAt": "2026-12-20T18:10:27.792Z"
+      "generatedAt": "2026-12-20T18:10:27.792Z",
+      "publishedAt": "2027-01-01T01:23:05.663Z"
     },
     {
       "id": "umum--pengetahuan--teknologi-sel-surya",

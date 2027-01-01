@@ -5,9 +5,9 @@ description: "Bandingkan jenis modul surya—monokristalin, polikristalin, dan t
 heroImage: "./hero.webp"
 heroImageAlt: "Ilustrasi modul surya dengan buku panduan tertutup di sampingnya"
 focusKeyphrase: "jenis modul surya"
-pubDate: "2026-12-20"
+pubDate: "2027-01-01"
 tags: ["pengetahuan-material", "modul-surya", "teknis"]
-draft: true
+draft: false
 ---
 
 Modul surya adalah komponen yang mengubah radiasi matahari menjadi listrik arus searah di dalam sistem PLTS. Bagi tim pengadaan, modul menentukan besar daya terpasang dalam kWp, jumlah string, dan kebutuhan luas area atap atau lahan. Ada tiga jenis modul surya yang mendominasi pasar proyek di Indonesia: monokristalin, polikristalin, dan thin film. Ulasan berikut membandingkan ketiganya dari ciri teknis, kelebihan, keterbatasan, sampai pemakaian yang lazim di lapangan.
